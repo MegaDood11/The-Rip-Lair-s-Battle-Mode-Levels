@@ -98,10 +98,11 @@ function sampleNPC.onNPCHarm(eventObj, v, reason, culprit)
 			else
 				SFX.play(59)
 				for i = -1,1 do
-					local n = NPC.spawn(33, v.x + v.width * 0.25, v.y - v.height * 1.5, player.section, false)
+					local n = NPC.spawn(33, v.x + v.width * 0.25, v.y - v.height - (culprit.height), player.section, false)
 					n.ai1 = 1
 					n.speedY = -8
-					n.speedX = 2 * i
+					if i == 0 then n.speedY = -9 end
+					n.speedX = i * 0.75
 				end
 			end
 		else
