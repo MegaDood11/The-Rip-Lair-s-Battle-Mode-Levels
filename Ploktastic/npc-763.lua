@@ -269,6 +269,8 @@ function sampleNPC.onTickEndNPC(v)
 						data.block = nil
 					end
 					data.respawn = true
+					v.friendly = false
+					v.noblockcollision = false
 				end
 			end
 			

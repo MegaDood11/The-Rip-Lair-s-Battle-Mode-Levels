@@ -18,8 +18,8 @@ end
 
 function onTick()
 	for _,v in ipairs(NPC.get()) do
-		if v.id == 79 or v.id == 80 or v.id == 83 then
-			if v.collidesBlockBottom then
+		if v.collidesBlockBottom then
+			if (v.id == 79 or v.id == 80 or v.id == 83) and (v.speedX ~= 0 or v.speedY ~= 0) then
 				v:kill(9)
 				SFX.play("plok_big_death.ogg")
 				Effect.spawn(790, v.x, v.y - 16)
