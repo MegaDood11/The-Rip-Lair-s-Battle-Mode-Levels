@@ -1,0 +1,6 @@
+gfxwidth=34
+gfxheight=48
+width=28
+height=48
+frames=6
+grid=2

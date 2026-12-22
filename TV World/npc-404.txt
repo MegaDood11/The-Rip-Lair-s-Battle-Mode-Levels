@@ -1,0 +1,7 @@
+
+gfxwidth=88
+gfxheight=148
+width=88
+height=148
+frames=1
+framestyle=1

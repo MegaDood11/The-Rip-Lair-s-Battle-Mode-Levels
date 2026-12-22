@@ -1,0 +1,8 @@
+gfxoffsety=2
+gfxwidth=106
+gfxheight=88
+width=106
+height=88
+frames=1
+framestyle=1
+grid=2

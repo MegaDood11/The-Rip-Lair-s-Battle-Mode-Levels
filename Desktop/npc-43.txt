@@ -1,0 +1,6 @@
+gfxoffsety=38
+gfxwidth=46
+gfxheight=58
+width=16
+height=16
+name="Cursor"

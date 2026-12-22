@@ -1,0 +1,24 @@
+{
+    "battleMessages": {
+        "stars": {
+            "spawn": "A Pink Bell appeared~!",
+            "oneAway": "{NAME} is one bell away, mew!",
+            "get": "Nya, {NAME} got a bell!"
+        },
+
+        "phanto": {
+            "spawn": {
+                "single": "The SOUL has appeared!",
+                "multiple": "The SOULS have appeared!"
+            },
+
+            "wear": {
+                "single": "You have the SOUL!\nTag someone else!",
+                "multiple": "You have a SOUL!\nTag someone else!"
+            },
+
+            "tag": "You tagged {NAME}!",
+            "fireTip": "TIP: Press ALT RUN\nto shoot [BIG SHOTS]!"
+        }
+    }
+}

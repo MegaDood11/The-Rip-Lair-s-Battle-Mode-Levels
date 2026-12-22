@@ -1,0 +1,212 @@
+fill-color = #FF9700
+
+[Back Clouds]
+img = "flowery-clouds-back.png"
+depth = 30000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+parallaxX = 0
+parallaxY = 0
+speedX = -0.16
+
+[Mid Clouds]
+img = "flowery-clouds-mid.png"
+depth = 27000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+parallaxX = 0
+parallaxY = 0
+speedX = -0.24
+
+[Cloud Highlights]
+img = "flowery-clouds-highlights.png"
+depth = 24000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+parallaxX = 0
+parallaxY = 0
+speedX = -0.32
+
+[Sun]
+img = "flowery-sun.png"
+depth = 22000
+repeatX = false
+repeatY = false
+alignX = CENTER
+alignY = TOP
+x = 120
+y = -44
+parallaxX = 0
+parallaxY = 0
+speedX = 0
+hidden = false
+
+[Sun Animated]
+img = "flowery-sun-animated-placeholder.png"
+depth = 22000
+repeatX = false
+repeatY = false
+alignX = CENTER
+alignY = TOP
+x = 127
+y = 160
+parallaxX = 0
+parallaxY = 0
+speedX = 0
+hidden = true
+fragshader = "flowery-sun-animated.frag"
+
+[Front Clouds]
+img = "flowery-clouds-front.png"
+depth = 21000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+parallaxX = 0
+parallaxY = 0
+speedX = -0.48
+
+[Distant Cliffs]
+img = "flowery-cliffs.png"
+depth = 20000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 38
+y = 144
+parallaxX = 0
+parallaxY = 0
+speedX = 0
+
+[Field]
+img = "flowery-field.png"
+depth = 18000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 246
+parallaxX = 0.06
+parallaxY = 0
+speedX = 0
+
+[Flower Layer 0]
+img = "flowery-layer-0.png"
+depth = 16000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = -44
+parallaxX = 0.08
+parallaxY = 0.0004
+speedX = 0
+
+[Flower Layer 1]
+img = "flowery-layer-1.png"
+depth = 14000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = -36
+parallaxX = 0.10
+parallaxY = 0.0014
+speedX = 0
+
+[Flower Layer 2]
+img = "flowery-layer-2.png"
+depth = 12000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = -26
+parallaxX = 0.12
+parallaxY = 0.0054
+speedX = 0
+
+[Flower Layer 3]
+img = "flowery-layer-3.png"
+depth = 10000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = -16
+parallaxX = 0.14
+parallaxY = 0.019
+speedX = 0
+
+[Flower Layer 4]
+img = "flowery-layer-4.png"
+depth = 8000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = 4
+parallaxX = 0.16
+parallaxY = 0.0444
+speedX = 0
+
+[Flower Layer 5]
+img = "flowery-layer-5.png"
+depth = 6000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = 24
+parallaxX = 0.18
+parallaxY = 0.0816
+speedX = 0
+
+[Flower Layer 6]
+img = "flowery-layer-6.png"
+depth = 4000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = 54
+parallaxX = 0.20
+parallaxY = 0.1524
+speedX = 0
+
+[Flower Layer 7]
+img = "flowery-layer-7.png"
+depth = 2000
+repeatX = true
+repeatY = false
+alignX = LEFT
+alignY = BOTTOM
+x = 0
+y = 94
+parallaxX = 0.22
+parallaxY = 0.2664
+speedX = 0

@@ -1,0 +1,8 @@
+Ring-a-Ding NPC based on the SMW Bowser Cannon, by Marioman2007, uses masking shader by the A2XT2 team with permission
+Pippo (the bird), Ballbuster (the mole) and Bastard (the frog) code very loosely based off S.Koopa0's goombuds
+Bert (the eating plant) code based on MegaDood's Trapdragon NPC
+Slackjaw (the fish) code based on Cheep Chomp NPC, coded by me, Murphmario and MegaDood
+Brick Block loosely based off FNC's version
+
+Everything else imported and coded by yours truly, all assets I've made here are free to use
+but PLEASE give credit, this level took like 5 months to make

@@ -1,0 +1,11 @@
+width = 80
+height = 80
+frames = 1
+framespeed = 8
+sizable = false
+passthrough = true
+pswitchable = false
+lava = false
+semisolid = false
+bumpable = false
+smashable = 0

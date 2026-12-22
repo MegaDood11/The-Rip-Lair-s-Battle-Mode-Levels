@@ -1,0 +1,6 @@
+image = background-757.png
+name = Bridge Arch Middle
+frames = 1
+framespeed = 8
+noshadows = false
+priority = -77

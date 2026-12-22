@@ -1,0 +1,7 @@
+gfxoffsety=8
+gfxwidth=60
+gfxheight=38
+width=60
+height=28
+name="Disk Drive"
+gridoffsetx=6

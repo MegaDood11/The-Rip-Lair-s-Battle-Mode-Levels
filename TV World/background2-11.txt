@@ -1,0 +1,12 @@
+fill-color = #000000
+
+[darkbluestars]
+img = background2-11.png
+frames = 29
+framespeed = 2
+color = #FFFFFF
+repeatX = 0
+repeatY = 0
+speedX = 1
+speedY = 1
+

@@ -1,0 +1,3 @@
+height=52
+cliffturn=1
+noiceball=1

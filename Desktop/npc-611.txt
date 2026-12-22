@@ -1,0 +1,3 @@
+gfxheight=30
+height=30
+name="Warning Egg"

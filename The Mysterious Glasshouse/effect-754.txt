@@ -1,0 +1,6 @@
+[1]
+import = ANTONBLAST_ENEMY
+onTick = ANTON_MOZZIE
+frames = 9
+framespeed = 4
+framestyle = 0

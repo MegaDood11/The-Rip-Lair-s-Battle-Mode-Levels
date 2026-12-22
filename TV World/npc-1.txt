@@ -1,0 +1,11 @@
+gfxoffsetx=0
+gfxoffsety=0
+gfxwidth=120
+gfxheight=134
+width=60
+height=60
+speed=1.38778e-16
+frames=5
+framespeed=10
+framestyle=1
+grid=2

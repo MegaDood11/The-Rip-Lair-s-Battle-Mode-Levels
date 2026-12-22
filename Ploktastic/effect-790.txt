@@ -1,0 +1,4 @@
+[1]
+frames=8
+import=AI_SINGLE
+framespeed=4

@@ -1,0 +1,10 @@
+gfxwidth=128
+width=128
+gfxheight=32
+nohurt=true
+playerblocktop=true
+npcblocktop=true
+frames=1
+framestyle=1
+ignorethrownnpcs=true
+setpos = false

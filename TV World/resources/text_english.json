@@ -1,0 +1,24 @@
+{
+    "battleMessages": {
+        "stars": {
+            "spawn": "Get the Ralsei plush!",
+            "oneAway": "{NAME} needs one more Ralsei plush!",
+            "get": "{NAME} got the Ralsei plush!"
+        },
+
+        "phanto": {
+            "spawn": {
+                "single": "The SOUL has appeared!",
+                "multiple": "The SOULS have appeared!"
+            },
+
+            "wear": {
+                "single": "You have the SOUL!\nTag someone else!",
+                "multiple": "You have a SOUL!\nTag someone else!"
+            },
+
+            "tag": "You tagged {NAME}!",
+            "fireTip": "TIP: Press ALT RUN\nto shoot [BIG SHOTS]!"
+        }
+    }
+}

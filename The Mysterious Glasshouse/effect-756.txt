@@ -1,0 +1,7 @@
+[1]
+import = ANTONBLAST_ENEMY
+frames = 2
+framespeed = 8
+framestyle = 1
+xOffset = -22
+yOffset = -18

@@ -1,0 +1,6 @@
+gfxwidth=64
+gfxheight=48
+width=64
+height=48
+name="Scamonty"
+grid=16

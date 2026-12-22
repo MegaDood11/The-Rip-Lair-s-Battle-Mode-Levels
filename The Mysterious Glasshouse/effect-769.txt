@@ -1,0 +1,6 @@
+[1]
+frames = 20
+framespeed = 4
+xAlign = MID
+yAlign = MID
+onTick = TICK_SINGLE

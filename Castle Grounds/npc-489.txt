@@ -1,0 +1,4 @@
+gfxwidth=48
+gfxheight=64
+frames=7
+framespeed=8

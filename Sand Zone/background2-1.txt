@@ -1,0 +1,9 @@
+[BG]
+img=background2-1.png
+y=0
+repeatX=true
+alignY=BOTTOM
+
+parallaxX=0.9
+parallaxY=1
+depth=0

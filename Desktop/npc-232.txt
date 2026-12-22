@@ -1,0 +1,6 @@
+gfxwidth=28
+gfxheight=28
+width=28
+height=20
+frames=1
+name="Msn 3.0"

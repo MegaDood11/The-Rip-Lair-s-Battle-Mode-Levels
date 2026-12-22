@@ -1,0 +1,101 @@
+fill-color = #000000
+
+[Room Gradient]
+img = "tv-world-gradient.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = false
+fitY = true
+parallaxX = 0
+parallaxY = 0
+depth = 1000
+
+[Far Star Field]
+img = "tv-world-stars-far.png"
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+repeatX = true
+repeatY = true
+parallaxX = 0
+parallaxY = 0
+speedX = -0.230769
+speedY = 0.230769
+depth = 900
+
+[Middle Star Field]
+img = "tv-world-stars-mid.png"
+alignX = LEFT
+alignY = TOP
+x = 0
+y = 0
+repeatX = true
+repeatY = true
+parallaxX = 0
+parallaxY = 0
+speedX = -0.461538
+speedY = 0.461538
+depth = 820
+
+[Starfield Shading]
+img = "tv-world-gradient-overlay.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = false
+fitY = true
+parallaxX = 0
+parallaxY = 0
+depth = 700
+
+[Far Girders]
+img = "tv-world-girder-far.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = true
+parallaxX = 0.50
+parallaxY = 1
+depth = 600
+
+[Middle Girders]
+img = "tv-world-girder-mid.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = true
+parallaxX = 0.40
+parallaxY = 1
+depth = 550
+
+[Large Girders]
+img = "tv-world-girder-large.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = true
+parallaxX = 0.60
+parallaxY = 1
+depth = 500
+
+[Near Girders]
+img = "tv-world-girder-near.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = true
+parallaxX = 0.70
+parallaxY = 1
+depth = 450
+
+[Top Studio Lights]
+img = "tv-world-top-lights.png"
+alignX = LEFT
+alignY = TOP
+repeatX = true
+repeatY = false
+parallaxX = 1
+parallaxY = 1
+depth = 400

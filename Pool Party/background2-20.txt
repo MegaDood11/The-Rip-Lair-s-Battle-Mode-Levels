@@ -1,0 +1,68 @@
+[background2]
+; Name that will appear in the editor
+name = "Afternoon Forst"
+; Backdrop fill color
+fill-color = #85f3ff
+
+[sky]
+depth = 1000
+img = "bsky.png"
+repeatX = true
+alignY = BOTTOM
+y = 160
+
+[skyalt]
+depth = INFINITE
+img = "bskyalt.png"
+repeatX = true
+alignY = BOTTOM
+y = -60
+
+[backhills]
+depth = 400
+img = "bbackhills.png"
+repeatX = true
+alignY = BOTTOM
+y = 256
+
+[fronthills]
+depth = 200
+img = "bfronthills.png"
+repeatX = true
+alignY = BOTTOM
+y = 192
+
+[backestClouds]
+image = "bg_backestClouds.png"
+repeatX = true
+depth = 800
+alignY = BOTTOM
+y = 192
+x = -128
+speedX = -0.02
+
+[smallClouds]
+image = "bg_smallClouds.png"
+repeatX = true
+depth = 600
+alignX = LEFT
+alignY = BOTTOM
+y=-32
+
+[backClouds]
+image = "bg_backClouds.png"
+repeatX = true
+depth = 500
+alignY = BOTTOM
+y = 96
+speedX = -0.075
+
+[frontClouds]
+image = "bg_frontClouds.png"
+repeatX = true
+depth = 300
+alignX = LEFT
+alignY = BOTTOM
+x = 96
+y = 96
+speedX = -0.2

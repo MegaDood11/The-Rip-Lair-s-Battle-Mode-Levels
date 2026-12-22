@@ -1,0 +1,4 @@
+gfxwidth=64
+width=64
+gfxheight=16
+height=16

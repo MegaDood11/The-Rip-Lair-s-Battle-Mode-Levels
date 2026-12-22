@@ -1,0 +1,5 @@
+image = background-773.png
+frames = 2
+framespeed = 4
+noshadows = false
+priority = -86

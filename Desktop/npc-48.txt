@@ -1,0 +1,7 @@
+gfxwidth=44
+gfxheight=44
+width=44
+height=44
+frames=4
+framespeed=8
+name="CD"

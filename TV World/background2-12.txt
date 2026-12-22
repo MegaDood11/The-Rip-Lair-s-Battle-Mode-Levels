@@ -1,0 +1,14 @@
+[background2]
+name = "SMW Trees"
+fill-color = black
+
+[back]
+depth = INFINITE
+img = "broundclear.png"
+repeatX = true
+repeatY = true
+speedX = 1.5
+speedY = -1.5
+frames = 29
+framespeed = 3
+priority = 5.5

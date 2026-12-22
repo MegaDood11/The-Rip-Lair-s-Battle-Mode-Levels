@@ -1,0 +1,20 @@
+Groovy Dee - Stage design and graphics
+
+DRACalgarLaw - Stage design, lua coding, graphics
+
+KurttheKing - Lua coding on doors
+ - With fixes from MegaDood
+
+Starshi - Graphics
+ - Assets primarily borrowed with permission from Cyber World
+
+MrDoubleA - Lua coding
+ - Sun visual effects
+ - Flower Man music logic and lyrics
+ - Phanto item music code
+
+MegaDood - Lua coding
+
+Akromaly - Dash panels
+
+SuperMario1313 - Lua coding

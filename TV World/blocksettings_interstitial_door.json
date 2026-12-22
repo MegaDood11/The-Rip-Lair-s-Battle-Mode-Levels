@@ -1,0 +1,35 @@
+{
+  "style": "groupbox",
+  "title": "Interstitial Door Settings",
+  "layout": [
+    {
+      "control": "checkbox",
+      "name": "active",
+      "title": "Active rainbow sign",
+      "tooltip": "When disabled, the door uses its original inactive gray GAME sign.",
+      "text-visible": true,
+      "value-default": true
+    },
+    {
+      "control": "spinBox",
+      "name": "rainbowSpeed",
+      "title": "Rainbow speed",
+      "tooltip": "Rainbow animation speed as a percentage of the original.",
+      "type": "int",
+      "value-min": -400,
+      "value-max": 400,
+      "value-default": 100
+    },
+    {
+      "control": "spinBox",
+      "name": "priority",
+      "title": "Render priority",
+      "tooltip": "Use -65 for background scenery. Higher values draw farther forward.",
+      "type": "double",
+      "value-min": -100,
+      "value-max": 10,
+      "value-step": 0.1,
+      "value-default": -65
+    }
+  ]
+}

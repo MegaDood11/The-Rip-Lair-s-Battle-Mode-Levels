@@ -1,0 +1,10 @@
+fill-color = #007474
+
+[BG]
+img=52
+parallaxX=0.5
+maxParallaxY=1
+alignY=BOTTOM
+fitY=true
+repeatX=true
+depth=100

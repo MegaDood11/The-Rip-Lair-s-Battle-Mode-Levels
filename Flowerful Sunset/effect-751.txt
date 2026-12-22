@@ -1,0 +1,8 @@
+[1]
+lifetime = 24
+frames=4
+framespeed = 6
+priority=-22
+xAlign=MID
+yAlign=MID
+rotation=20

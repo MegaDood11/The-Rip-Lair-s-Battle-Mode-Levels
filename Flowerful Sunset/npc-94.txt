@@ -1,0 +1,9 @@
+gfxoffsety=2
+gfxwidth=160
+gfxheight=96
+width=128
+height=96
+speed=1.38778e-16
+frames=28
+framespeed=6
+framestyle=1

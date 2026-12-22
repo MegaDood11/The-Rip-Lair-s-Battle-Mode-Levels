@@ -1,0 +1,84 @@
+{
+  "style": "groupbox",
+  "title": "Tenna Cabbage Dance Settings",
+  "layout": [
+    {
+      "control": "spinBox",
+      "name": "animationSpeed",
+      "title": "Animation Speed",
+      "type": "double",
+      "tooltip": "GameMaker image_speed in DELTARUNE's 30 FPS timing. The source preset uses 0.25.",
+      "value-default": 1,
+      "value-min": 0,
+      "value-max": 4,
+      "single-step": 0.05
+    },
+    {
+      "control": "spinBox",
+      "name": "startFrame",
+      "title": "Starting Frame",
+      "type": "int",
+      "tooltip": "The first frame used when the NPC becomes active.",
+      "value-default": 0,
+      "value-min": 0,
+      "value-max": 92,
+      "single-step": 1
+    },
+    {
+      "control": "checkbox",
+      "name": "sourceWobble",
+      "title": "Use Source Wobble",
+      "tooltip": "Applies Tenna preset 24's wobblestate 8 deformation.",
+      "value-default": false
+    },
+    {
+      "control": "checkbox",
+      "name": "reverseWobble",
+      "title": "Reverse Wobble",
+      "tooltip": "Mirrors the direction of the source top-edge deformation.",
+      "value-default": false
+    },
+    {
+      "control": "spinBox",
+      "name": "wobbleAmount",
+      "title": "Wobble Amount",
+      "type": "double",
+      "tooltip": "Double-scaled source default: 15.4 pixels (7.7 source pixels).",
+      "value-default": 15.4,
+      "value-min": 0,
+      "value-max": 128,
+      "single-step": 0.2
+    },
+    {
+      "control": "spinBox",
+      "name": "wobbleTime",
+      "title": "Wobble Time",
+      "type": "double",
+      "tooltip": "Source default: 6 DELTARUNE steps.",
+      "value-default": 6,
+      "value-min": 0.1,
+      "value-max": 60,
+      "single-step": 0.1
+    },
+    {
+      "control": "spinBox",
+      "name": "drawOffsetX",
+      "title": "Draw Offset X",
+      "type": "double",
+      "value-default": 0,
+      "value-min": -512,
+      "value-max": 512,
+      "single-step": 1
+    },
+    {
+      "control": "spinBox",
+      "name": "drawOffsetY",
+      "title": "Draw Offset Y",
+      "type": "double",
+      "value-default": 16,
+      "value-min": -512,
+      "value-max": 512,
+      "single-step": 1
+    }
+  ]
+}

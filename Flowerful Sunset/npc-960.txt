@@ -1,0 +1,4 @@
+wornAuraEffectColor = #FFFF40
+shakeSound = "resources/soul_awaken.ogg"
+chargeAnticipationSound = "resources/soul_charge_anticipation.ogg"
+chargeSound = "resources/soul_charge.ogg"

@@ -1,0 +1,7 @@
+gfxoffsety=0
+gfxwidth=30
+gfxheight=30
+width=30
+height=30
+frames=1
+name="Stomped Error"

@@ -1,0 +1,6 @@
+image = background-755.png
+name = Bridge Top Right
+frames = 1
+framespeed = 8
+noshadows = false
+priority = -77

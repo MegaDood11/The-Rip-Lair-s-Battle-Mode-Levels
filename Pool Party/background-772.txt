@@ -1,0 +1,4 @@
+image = background-772.png
+frames = 1
+framespeed = 8
+priority = -70

@@ -1,0 +1,7 @@
+gfxwidth=44
+gfxheight=74
+width=44
+height=74
+frames=3
+framestyle=1
+grid=2

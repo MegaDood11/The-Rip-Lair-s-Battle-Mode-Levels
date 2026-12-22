@@ -1,0 +1,6 @@
+image = background-756.png
+name = Bridge Arch Left
+frames = 1
+framespeed = 8
+noshadows = false
+priority = -77

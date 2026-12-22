@@ -1,0 +1,12 @@
+fill-color = #5AAEAD
+
+[Sky]
+img=13
+
+repeatX=true
+repeatY=true
+alignY=BOTTOM
+
+parallaxX=0
+parallaxY=0
+priority=-99

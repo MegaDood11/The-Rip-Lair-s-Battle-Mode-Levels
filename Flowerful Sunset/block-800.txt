@@ -1,0 +1,6 @@
+image = block-159.png
+gfxwidth = 40
+width = 40
+height = 40
+gfxheight = 40
+frames = 1

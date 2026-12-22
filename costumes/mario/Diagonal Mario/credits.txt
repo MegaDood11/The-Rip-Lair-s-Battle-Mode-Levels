@@ -1,0 +1,10 @@
+Diagonal Mario costume by Zero Unhope (based on SMW Mario costume by  MrDoubleA)
+
+Mario, Super Mushroom, Fire Flower and Fireball sprites made by Lester_Vine, ripped by Zero from hack with screenshots 
+
+
+All credits in costume.lua remain unchanged
+
+To make this costume work, put the Diagonal Mario folder into 
+costumes - mario 
+folders in data folder of SMBX2. Or put it into same folders in your level folder. 

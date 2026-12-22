@@ -1,0 +1,5 @@
+gfxoffsety=0
+gfxheight=32
+width=32
+height=32
+name="Folder"

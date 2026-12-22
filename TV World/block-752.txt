@@ -1,0 +1,8 @@
+frames=1
+sizable=true
+passthrough=true
+pswitchable=false
+lava=false
+semisolid=false
+bumpable=false
+smashable=0

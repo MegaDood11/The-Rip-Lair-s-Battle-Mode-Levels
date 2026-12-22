@@ -1,0 +1,9 @@
+gfxoffsety=28
+gfxwidth=112
+gfxheight=112
+width=56
+height=56
+frames=6
+framespeed=16
+framestyle=0
+grid=4

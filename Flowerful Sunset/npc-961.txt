@@ -1,0 +1,6 @@
+gfxwidth = 90
+gfxheight = 50
+width = 32
+height = 16
+frames = 1
+framestyle = 1

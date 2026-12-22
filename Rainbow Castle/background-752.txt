@@ -1,0 +1,5 @@
+width=32
+height=160
+gfxwidth=32
+gfxheight=160
+priority=-85

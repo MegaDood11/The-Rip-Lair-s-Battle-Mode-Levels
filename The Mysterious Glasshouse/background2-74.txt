@@ -1,0 +1,31 @@
+fill-color=0x000000
+
+[Layer 1]
+depth=400
+img="bg-back.png"
+repeatX=true
+repeatY=true
+alignX=LEFT
+alignY=BOTTOM
+parallaxX=0
+parallaxY=0
+
+[Layer 2]
+depth=250
+img="bg-mid.png"
+repeatX=true
+repeatY=true
+alignX=LEFT
+alignY=BOTTOM
+parallaxX=0.3
+parallaxY=0.3
+
+[Layer 3]
+depth=200
+img="bg-front.png"
+repeatX=true
+repeatY=true
+alignX=LEFT
+alignY=BOTTOM
+parallaxX=0.6
+parallaxY=0.6

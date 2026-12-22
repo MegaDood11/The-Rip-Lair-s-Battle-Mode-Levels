@@ -1,0 +1,6 @@
+--- Anton Costume Credits ---
+
+Ported/Edited by Sleepy Dee
+Lua assistance by John Nameless and MegaDood
+
+---------------------------------

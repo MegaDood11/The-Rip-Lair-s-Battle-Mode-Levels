@@ -1,0 +1,8 @@
+gfxwidth=64
+width=64
+gfxheight=48
+height=48
+gfxoffsety=10
+frames=4
+playerblocktop=false
+npcblocktop=false

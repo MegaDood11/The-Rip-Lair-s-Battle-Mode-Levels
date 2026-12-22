@@ -1,0 +1,11 @@
+gfxwidth=64
+gfxheight=64
+width=32
+height=32
+playerblocktop=0
+grabtop=0
+jumphurt=0
+speed=1.4
+cliffturn=1
+nofireball=1
+name="Tribal Guy"

@@ -1,0 +1,5 @@
+image = background-950.png
+frames = 4
+framespeed = 12
+noshadows = false
+priority = -100

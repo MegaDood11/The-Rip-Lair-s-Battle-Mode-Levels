@@ -1,0 +1,4 @@
+[1]
+frames=2
+framespeed=4
+import = AI_SINGLE

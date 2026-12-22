@@ -1,0 +1,3 @@
+frames=2
+priority=-85
+framespeed=8

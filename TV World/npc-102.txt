@@ -1,0 +1,7 @@
+
+gfxwidth=62
+gfxheight=78
+width=64
+height=64
+frames=1
+framestyle=1
